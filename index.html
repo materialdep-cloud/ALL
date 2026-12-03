@@ -185,6 +185,9 @@
                             <h2 class="text-xl sm:text-2xl lg:text-3xl font-black text-[#16a34a] mt-1 tracking-widest">
                                 綠園生活
                             </h2>
+                            <p class="text-xs sm:text-sm font-black text-[#15803d]/80 mt-0.5 tracking-wider">
+                                (雲端版)
+                            </p>
                         </div>
 
                         <!-- 右側抬頭小花 -->
@@ -271,7 +274,7 @@
                 </div>
             </div>
 
-            <!-- 圓形工具按鈕網格 - 按依循指定順序排列 (1~10) -->
+            <!-- 圓形工具按鈕網格 - 移除系統庫存、理貨倉補貨安全庫存、生菜庫存進貨日回推系統 (剩餘 9 個) -->
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 md:gap-8 max-w-4xl mx-auto">
                 
                 <!-- 1. DM -->
@@ -293,27 +296,7 @@
                     <h3 class="text-base md:text-xl font-black text-blue-950 mt-1 tracking-wider z-20">DM</h3>
                 </a>
 
-                <!-- 2. 系統庫存 -->
-                <a href="https://materialdep-cloud.github.io/Real-time-inventory/" target="_blank" rel="noopener noreferrer"
-                   class="q-button bg-[#bca6fe] rounded-full group">
-                    <div class="glossy-light"></div>
-                    <div class="w-20 h-20 md:w-24 md:h-24 z-20 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
-                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-md">
-                            <path d="M40 76 L32 85 H68 L60 76 Z" fill="#94a3b8" stroke="#2e1065" stroke-width="4" stroke-linejoin="round"/>
-                            <rect x="45" y="65" width="10" height="12" fill="#cbd5e1" stroke="#2e1065" stroke-width="4"/>
-                            <rect x="16" y="18" width="68" height="48" rx="10" fill="#ffffff" stroke="#2e1065" stroke-width="4"/>
-                            <rect x="22" y="24" width="56" height="36" rx="6" fill="#eff6ff"/>
-                            <path d="M32 40 Q36 36 40 40" fill="none" stroke="#2e1065" stroke-width="3.5" stroke-linecap="round"/>
-                            <path d="M60 40 Q64 36 68 40" fill="none" stroke="#2e1065" stroke-width="3.5" stroke-linecap="round"/>
-                            <path d="M46 48 Q50 52 54 48" fill="none" stroke="#e11d48" stroke-width="4.5" stroke-linecap="round"/>
-                            <rect x="68" y="10" width="18" height="18" rx="4" fill="#a7f3d0" stroke="#2e1065" stroke-width="3"/>
-                            <text x="71" y="22" font-size="10" font-weight="900" fill="#047857">DATA</text>
-                        </svg>
-                    </div>
-                    <h3 class="text-base md:text-xl font-black text-purple-950 mt-1 tracking-wider z-20">系統庫存</h3>
-                </a>
-
-                <!-- 3. 盤盈虧彙總分析工具 (全新新增) -->
+                <!-- 2. 盤盈虧彙總分析工具 -->
                 <a href="https://materialdep-cloud.github.io/inventory/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#fca5a5] rounded-full group">
                     <div class="glossy-light"></div>
@@ -342,25 +325,7 @@
                     <h3 class="text-xs md:text-sm font-black text-rose-950 mt-1 text-center leading-tight z-20">盤盈虧<br>彙總分析工具</h3>
                 </a>
 
-                <!-- 4. 理貨倉補貨安全庫存 -->
-                <a href="https://materialdep-cloud.github.io/Restock/" target="_blank" rel="noopener noreferrer"
-                   class="q-button bg-[#8ade9c] rounded-full group">
-                    <div class="glossy-light"></div>
-                    <div class="w-20 h-20 md:w-24 md:h-24 z-20 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
-                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-md">
-                            <polygon points="50,18 15,42 85,42" fill="#ff7e79" stroke="#14532d" stroke-width="4" stroke-linejoin="round"/>
-                            <rect x="22" y="42" width="56" height="38" rx="8" fill="#ffffff" stroke="#14532d" stroke-width="4"/>
-                            <rect x="36" y="52" width="28" height="28" rx="4" fill="#bfdbfe" stroke="#14532d" stroke-width="3"/>
-                            <line x1="36" y1="62" x2="64" y2="62" stroke="#14532d" stroke-width="2"/>
-                            <line x1="36" y1="72" x2="64" y2="72" stroke="#14532d" stroke-width="2"/>
-                            <circle cx="78" cy="35" r="11" fill="#22c55e" stroke="#14532d" stroke-width="3"/>
-                            <path d="M73 35 L77 39 L84 31" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-xs md:text-sm font-black text-green-950 mt-1 text-center leading-tight z-20">理貨倉<br>補貨安全庫存</h3>
-                </a>
-
-                <!-- 5. 倉管新人培訓系統 -->
+                <!-- 3. 倉管新人培訓系統 -->
                 <a href="https://materialdep-cloud.github.io/new/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#5fe3cb] rounded-full group">
                     <div class="glossy-light"></div>
@@ -387,7 +352,7 @@
                     <h3 class="text-xs md:text-sm font-black text-teal-950 mt-1 text-center leading-tight z-20">倉管<br>新人培訓系統</h3>
                 </a>
 
-                <!-- 6. LINE派車系統 -->
+                <!-- 4. LINE派車系統 -->
                 <a href="https://materialdep-cloud.github.io/LINE/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#a4f2b5] rounded-full group">
                     <div class="glossy-light"></div>
@@ -407,7 +372,7 @@
                     <h3 class="text-base md:text-xl font-black text-emerald-950 mt-1 tracking-wider z-20">LINE派車系統</h3>
                 </a>
 
-                <!-- 7. 家樂福外箱貼列印 (全新新增) -->
+                <!-- 5. 家樂福外箱貼列印 -->
                 <a href="https://materialdep-cloud.github.io/copy/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#fed7aa] rounded-full group">
                     <div class="glossy-light"></div>
@@ -437,7 +402,7 @@
                     <h3 class="text-xs md:text-sm font-black text-amber-950 mt-1 text-center leading-tight z-20">家樂福<br>外箱貼列印</h3>
                 </a>
 
-                <!-- 8. 包材庫存列印 (全新新增) -->
+                <!-- 6. 包材庫存列印 -->
                 <a href="https://materialdep-cloud.github.io/Printing-Packaging-Materials/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#f5d0fe] rounded-full group">
                     <div class="glossy-light"></div>
@@ -462,34 +427,7 @@
                     <h3 class="text-xs md:text-sm font-black text-purple-950 mt-1 text-center leading-tight z-20">包材庫存<br>列印</h3>
                 </a>
 
-                <!-- 9. 生菜庫存進貨日回推系統 -->
-                <a href="https://materialdep-cloud.github.io/lettuce-calculator_IN/" target="_blank" rel="noopener noreferrer"
-                   class="q-button bg-[#a5f3fc] rounded-full group">
-                    <div class="glossy-light"></div>
-                    <div class="w-20 h-20 md:w-24 md:h-24 z-20 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">
-                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-md">
-                            <!-- 日曆本主體 -->
-                            <rect x="22" y="26" width="56" height="52" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="4"/>
-                            <!-- 日曆上方紅色邊條 -->
-                            <path d="M22 34 V28 Q22 26 28 26 H72 Q78 26 78 28 V34 Z" fill="#f43f5e" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/>
-                            <!-- 日曆吊環 -->
-                            <rect x="30" y="16" width="6" height="14" rx="3" fill="#94a3b8" stroke="#0f766e" stroke-width="3"/>
-                            <rect x="47" y="16" width="6" height="14" rx="3" fill="#94a3b8" stroke="#0f766e" stroke-width="3"/>
-                            <rect x="64" y="16" width="6" height="14" rx="3" fill="#94a3b8" stroke="#0f766e" stroke-width="3"/>
-                            <!-- 日曆內的小生菜 -->
-                            <path d="M40 52 C35 44 45 38 50 45 C55 38 65 44 60 52 C65 58 55 64 50 60 C45 64 35 58 40 52 Z" fill="#4ade80" stroke="#0f766e" stroke-width="3.5" stroke-linejoin="round"/>
-                            <circle cx="46" cy="50" r="2.5" fill="#0f766e"/>
-                            <circle cx="54" cy="50" r="2.5" fill="#0f766e"/>
-                            <path d="M48 54 Q50 56 52 54" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
-                            <!-- 逆時針回推箭頭 -->
-                            <path d="M78 55 A 16 16 0 1 0 66 72" fill="none" stroke="#ea580c" stroke-width="4.5" stroke-linecap="round"/>
-                            <polygon points="62,72 72,74 68,66" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-xs md:text-sm font-black text-cyan-950 mt-1 text-center leading-tight z-20">生菜庫存<br>進貨日回推系統</h3>
-                </a>
-
-                <!-- 10. 產品箱重量計算 -->
+                <!-- 7. 產品箱重量計算 -->
                 <a href="https://materialdep-cloud.github.io/-weight/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#ffa6a6] rounded-full group">
                     <div class="glossy-light"></div>
@@ -509,7 +447,7 @@
                     <h3 class="text-xs md:text-sm font-black text-red-950 mt-1 text-center leading-tight z-20">產品箱<br>重量計算</h3>
                 </a>
 
-                <!-- 11. 生菜重量川聖 -->
+                <!-- 8. 生菜重量川聖 -->
                 <a href="https://materialdep-cloud.github.io/lettuce-calculator_-1/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#ffb076] rounded-full group">
                     <div class="glossy-light"></div>
@@ -529,7 +467,7 @@
                     <h3 class="text-xs md:text-sm font-black text-orange-950 mt-1 text-center leading-tight z-20">生菜重量<br>川聖</h3>
                 </a>
 
-                <!-- 12. 生菜重量邱薏芬 -->
+                <!-- 9. 生菜重量邱薏芬 -->
                 <a href="https://materialdep-cloud.github.io/lettuce-calculator/" target="_blank" rel="noopener noreferrer"
                    class="q-button bg-[#ffd946] rounded-full group">
                     <div class="glossy-light"></div>
@@ -547,11 +485,6 @@
                     </div>
                     <h3 class="text-xs md:text-sm font-black text-yellow-950 mt-1 text-center leading-tight z-20">生菜重量<br>邱薏芬</h3>
                 </a>
-
-            </div>
-                <div class="hidden md:flex items-center justify-center border-4 border-dashed border-[#a2d4ab]/30 rounded-full aspect-square opacity-30 select-none">
-                    <span class="text-2xl text-[#2e623a]">🌼</span>
-                </div>
 
             </div>
 
